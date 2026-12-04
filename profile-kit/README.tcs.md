@@ -31,9 +31,9 @@ Interested in application development, database systems and dependable software 
 | Project | Engineering scope | Stack |
 | :--- | :--- | :--- |
 | **[Smart Energy](https://github.com/JVP11/smart-energy)** | Academic DBMS project with schema, dashboards and deployment documentation. | Flask / PostgreSQL |
-| **[FoodLink](https://github.com/JVP11/foodlink)** | Role-based food redistribution; partial archive recovery, full upload pending. | PHP / MySQL |
+| **[FoodLink](https://github.com/JVP11/foodlink)** | Recovered PHP/MySQL platform; source and preview published, original database-backed app incomplete. | PHP / MySQL |
 | **[NOVAGEN / SafeInk](https://github.com/JVP11/NOVAGEN)** | Interdisciplinary food-freshness concept; scientific validation pending. | Flutter / applied AI |
-| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Adversarial search engine and recorded benchmark; full UI upload pending. | JavaScript / search |
+| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Original interactive browser game, Pygame source, notebook and recorded search benchmark. | JavaScript / search |
 | **[SIGNAL](https://github.com/JVP11/signal-telemetry)** | Synthetic telemetry and live dashboard; AI-assisted lab. | Python / WebSockets |
 | **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Team competition reports and recorded results; complete source not public. | Computer vision / controls |
 
