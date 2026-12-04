@@ -1,67 +1,59 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Jonathan Varghese Paul — Autonomy, Robotics and Intelligent Systems"/>
-</p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Jonathan Varghese Paul — autonomy, robotics and intelligence"/></p>
 
-<h3 align="center">Building software for machines that operate in the real world.</h3>
-<p align="center">Computer Science & Engineering · India</p>
+<h3 align="center">Software for intelligent machines. Engineering for the real world.</h3>
+<p align="center"><a href="https://in.linkedin.com/in/jonathan-varghese-paul-8a3074330">LinkedIn</a> · <a href="https://github.com/JVP11?tab=repositories">Repositories</a> · Computer Science &amp; Engineering, MACE, India</p>
 
 ---
 
-## 01 / Engineering focus
+## 01 / Mission
 
-I am a computer science engineering student working at the intersection of autonomous systems, robotics and applied AI. My interests span flight software, multi-agent coordination, operator interfaces and edge perception — with an emphasis on simulation, hardware integration and operational safety.
+I am a computer science engineering student exploring autonomous systems, ground control, robotics and applied AI. I work across the software–hardware boundary, with an emphasis on simulation, operator tools, perception and safe integration.
 
-| Domain | Focus |
-| :--- | :--- |
-| **Autonomous aerial systems** | MAVLink, ground control, mission planning and fleet coordination |
-| **Robotics & autonomy** | Multi-agent planning, ROS 2, Gazebo and simulation-first development |
-| **Computer vision** | Visual perception, lane detection and edge inference |
-| **Systems engineering** | Hardware–software integration, telemetry and safety-aware control |
+**Focus:** mission planning · multi-agent coordination · edge perception · telemetry · engineering verification.
 
 ## 02 / Selected engineering work
 
-| Project | Engineering scope |
+| Project | Technical scope | Context |
+| :--- | :--- | :--- |
+| **[ASTHRA / Ground Control](https://github.com/JVP11/qgroundcontrol)** | Qt 6, MAVLink, KML survey geometry and fleet mission planning | QGroundControl-derived development |
+| **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Camera-based vehicle perception and control | Team competition submission |
+| **[NOVAGEN / SafeInk](https://github.com/JVP11/NOVAGEN)** | Smartphone-based food freshness concept and Flutter web deployment | Interdisciplinary team project |
+| **[RIA](https://github.com/JVP11/RIA)** | Multi-agent planning, ROS 2 and Gazebo | Research concept |
+| **[Smart Energy](https://github.com/JVP11/smart-energy)** | Flask, PostgreSQL, database design and analytics | Academic DBMS project |
+
+## 03 / Engineering labs
+
+AI-assisted learning prototypes, separate from team achievements. These small projects explore foundational building blocks for autonomous systems.
+
+| Prototype | Scope |
 | :--- | :--- |
-| **ASTHRA** | Multi-UAV ground control development: KML survey geometry, percentage-based area allocation and per-vehicle mission upload. Qt 6 / MAVLink. In development. |
-| **[RIA](https://github.com/JVP11/RIA)** | Cognitive robotics exploration with multi-agent planning, ROS 2 and Gazebo. |
-| **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Camera-based autonomous vehicle development, perception and control. |
-| **[NOVAGEN](https://github.com/JVP11/NOVAGEN)** | SafeInk: interdisciplinary food-freshness innovation exploring smartphone image processing and on-device analysis. |
-| **[Smart Energy](https://github.com/JVP11/smart-energy)** | Energy systems software exploration. |
+| [![PULSE](https://raw.githubusercontent.com/JVP11/pulse-system-monitor/main/assets/header.svg)](https://github.com/JVP11/pulse-system-monitor) | **System observability** — CPU, memory and disk sampling |
+| [![VECTOR](https://raw.githubusercontent.com/JVP11/vector-pathfinding/main/assets/header.svg)](https://github.com/JVP11/vector-pathfinding) | **Planning** — A* shortest paths on a binary grid |
+| [![SENTINEL](https://raw.githubusercontent.com/JVP11/sentinel-vision/main/assets/header.svg)](https://github.com/JVP11/sentinel-vision) | **Perception** — foreground motion detection |
+| [![ORBIT](https://raw.githubusercontent.com/JVP11/orbit-simulator/main/assets/header.svg)](https://github.com/JVP11/orbit-simulator) | **Simulation** — interactive normalized two-body physics |
+| [![SIGNAL](https://raw.githubusercontent.com/JVP11/signal-telemetry/main/assets/header.svg)](https://github.com/JVP11/signal-telemetry) | **Communications** — synthetic WebSocket telemetry |
 
-## 03 / Technical toolkit
+## 04 / Technical toolkit
 
-| Layer | Technologies |
+| Domain | Technologies explored |
 | :--- | :--- |
-| Languages | `Python` · `C++` · `C` |
-| Autonomy | `PX4` · `MAVLink` · `MAVSDK` · `ROS 2` |
-| Simulation | `Gazebo` · `SITL` |
-| Perception | `OpenCV` · `TensorFlow Lite` |
-| Interfaces & platforms | `Qt / QML` · `Linux` · `NVIDIA Jetson` · `Arduino` |
+| Programming | C++ · Python · C · JavaScript |
+| Autonomy | PX4 · MAVLink · MAVSDK · ROS 2 |
+| Simulation | Gazebo · SITL |
+| Perception | OpenCV · TensorFlow Lite |
+| Platforms | Linux · Qt / QML · NVIDIA Jetson · Arduino |
+| Application systems | Flask · PostgreSQL · Flutter · WebSockets |
 
-## 04 / Recognition & team milestones
+## 05 / Recognition
 
-- **NIDAR 2026** — AIR 1, Outstanding Design Presentation, Team Latency Zero.
-- **aBAJA SAEINDIA 2026** — 7th in object detection and 14th overall, team results.
-- **FAO Youth Agrifood Innovation Challenge** — National finalist, Better Production category, Team NOVAGEN.
+- NIDAR — AIR 1, Outstanding Design Presentation, Team Latency Zero.
+- aBAJA SAEINDIA 2026 — 7th in object detection and 14th overall (team results).
+- FAO Youth Agrifood Innovation Challenge — national finalist, Better Production category, Team NOVAGEN.
 
-## 05 / Engineering philosophy
+## 06 / Engineering principles
 
 **Simulate before deployment. Validate before actuation. Design for failure, not just success.**
 
-Interested in collaboration across autonomous systems, robotics and applied AI.
+Interested in engineering opportunities and collaboration in robotics, autonomy and applied AI.
 
-## 06 / Engineering labs
-
-Small AI-assisted learning prototypes, separate from competition and team projects.
-
-| Lab | Scope |
-| :--- | :--- |
-| [PULSE](https://github.com/JVP11/pulse-system-monitor) | System resource monitoring |
-| [VECTOR](https://github.com/JVP11/vector-pathfinding) | A* grid path planning |
-| [SENTINEL](https://github.com/JVP11/sentinel-vision) | Local camera motion detection |
-| [ORBIT](https://github.com/JVP11/orbit-simulator) | Interactive two-body simulation |
-| [SIGNAL](https://github.com/JVP11/signal-telemetry) | Synthetic WebSocket telemetry |
-
----
-
-<p align="center"><a href="https://github.com/JVP11">GITHUB / JVP11</a> &nbsp; · &nbsp; ENGINEERING THROUGH EXPERIMENTATION</p>
+<p align="center"><a href="https://in.linkedin.com/in/jonathan-varghese-paul-8a3074330">CONNECT ON LINKEDIN</a> · <a href="https://github.com/JVP11">GITHUB / JVP11</a></p>
