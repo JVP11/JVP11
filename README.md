@@ -18,7 +18,7 @@ I am a computer science engineering student exploring autonomous systems, ground
 | **[ASTHRA / Ground Control](https://github.com/JVP11/qgroundcontrol)** | Qt 6, MAVLink, KML survey geometry and fleet mission planning | QGroundControl-derived development |
 | **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Camera-based vehicle perception and control | Team competition submission |
 | **[NOVAGEN / SafeInk](https://github.com/JVP11/NOVAGEN)** | Smartphone-based food freshness concept and Flutter web deployment | Interdisciplinary team project |
-| **[RIA](https://github.com/JVP11/RIA)** | Multi-agent planning, ROS 2 and Gazebo | Research concept |
+| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation; ROS 2 and Gazebo roadmap | Tested Python prototype |
 | **[Smart Energy](https://github.com/JVP11/smart-energy)** | Flask, PostgreSQL, database design and analytics | Academic DBMS project |
 
 ## 03 / Engineering labs
@@ -27,11 +27,11 @@ AI-assisted learning prototypes, separate from team achievements. These small pr
 
 | Prototype | Scope |
 | :--- | :--- |
-| [![PULSE](https://raw.githubusercontent.com/JVP11/pulse-system-monitor/main/assets/header.svg)](https://github.com/JVP11/pulse-system-monitor) | **System observability** — CPU, memory and disk sampling |
-| [![VECTOR](https://raw.githubusercontent.com/JVP11/vector-pathfinding/main/assets/header.svg)](https://github.com/JVP11/vector-pathfinding) | **Planning** — A* shortest paths on a binary grid |
-| [![SENTINEL](https://raw.githubusercontent.com/JVP11/sentinel-vision/main/assets/header.svg)](https://github.com/JVP11/sentinel-vision) | **Perception** — foreground motion detection |
-| [![ORBIT](https://raw.githubusercontent.com/JVP11/orbit-simulator/main/assets/header.svg)](https://github.com/JVP11/orbit-simulator) | **Simulation** — interactive normalized two-body physics |
-| [![SIGNAL](https://raw.githubusercontent.com/JVP11/signal-telemetry/main/assets/header.svg)](https://github.com/JVP11/signal-telemetry) | **Communications** — synthetic WebSocket telemetry |
+| [![PULSE](https://raw.githubusercontent.com/JVP11/pulse-system-monitor/main/assets/header.svg)](https://github.com/JVP11/pulse-system-monitor) | **System observability** — Local dashboard, CPU, memory and disk sampling |
+| [![VECTOR](https://raw.githubusercontent.com/JVP11/vector-pathfinding/main/assets/header.svg)](https://github.com/JVP11/vector-pathfinding) | **Planning** — Interactive A*, Dijkstra and BFS comparison |
+| [![SENTINEL](https://raw.githubusercontent.com/JVP11/sentinel-vision/main/assets/header.svg)](https://github.com/JVP11/sentinel-vision) | **Perception** — Foreground motion detection and offline video analytics |
+| [![ORBIT](https://raw.githubusercontent.com/JVP11/orbit-simulator/main/assets/header.svg)](https://github.com/JVP11/orbit-simulator) | **Simulation** — Interactive two-body physics with two integrators |
+| [![SIGNAL](https://raw.githubusercontent.com/JVP11/signal-telemetry/main/assets/header.svg)](https://github.com/JVP11/signal-telemetry) | **Communications** — Synthetic WebSocket telemetry and live dashboard |
 
 ## 04 / Technical toolkit
 
