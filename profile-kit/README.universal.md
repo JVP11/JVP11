@@ -32,14 +32,25 @@ Building software for intelligent machines and reliable applications. Student en
 | :--- | :--- | :--- |
 | **[ASTHRA](https://github.com/JVP11/qgroundcontrol)** | QGroundControl-derived fleet mission planning; upstream attribution retained. | C++ / Qt / MAVLink |
 | **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Team competition reports and recorded results; complete source not public. | Computer vision / controls |
-| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation and ROS 2 message adapter. | Python / ROS 2 |
-| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Adversarial search engine and recorded benchmark; full UI upload pending. | JavaScript / search |
+| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation; ROS 2 Jazzy message round-trip verified in CI. | Python / ROS 2 |
+| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Original interactive browser game, Pygame source, notebook and recorded search benchmark. | JavaScript / search |
 | **[NOVAGEN / SafeInk](https://github.com/JVP11/NOVAGEN)** | Interdisciplinary food-freshness concept; scientific validation pending. | Flutter / applied AI |
 | **[Smart Energy](https://github.com/JVP11/smart-energy)** | Academic DBMS project with schema, dashboards and deployment documentation. | Flask / PostgreSQL |
 | **[SENTINEL](https://github.com/JVP11/sentinel-vision)** | Motion analysis and CPU/CUDA/TensorRT benchmark tooling; GPU results pending. | Python / OpenCV / ONNX |
 | **[VECTOR](https://github.com/JVP11/vector-pathfinding)** | A*, BFS, Dijkstra visualizer and seeded path-cost benchmarks; AI-assisted lab. | Python / JavaScript |
-| **[FoodLink](https://github.com/JVP11/foodlink)** | Role-based food redistribution; partial archive recovery, full upload pending. | PHP / MySQL |
+| **[FoodLink](https://github.com/JVP11/foodlink)** | Recovered PHP/MySQL platform; source and preview published, original database-backed app incomplete. | PHP / MySQL |
 | **[SIGNAL](https://github.com/JVP11/signal-telemetry)** | Synthetic telemetry and live dashboard; AI-assisted lab. | Python / WebSockets |
+
+### Evidence of implementation
+
+| Ground control | Adversarial search |
+| :---: | :---: |
+| [![ASTHRA ground station](https://raw.githubusercontent.com/JVP11/qgroundcontrol/master/docs/media/asthra-gcs.png)](https://github.com/JVP11/qgroundcontrol) | [![Running browser game](https://raw.githubusercontent.com/JVP11/knights-vs-dragon/main/docs/media/gameplay.png)](https://github.com/JVP11/knights-vs-dragon) |
+| QGroundControl-derived interface | Actual game screenshot |
+
+**Recorded algorithm result:** Alpha-Beta explored 141 nodes versus Minimax's 1,449 at depth five, returning the same score on the benchmark position. [Method and raw results](https://github.com/JVP11/knights-vs-dragon/blob/main/docs/benchmark.json).
+
+**Verification:** [ROS 2 message integration](https://github.com/JVP11/RIA/actions/runs/47272310734) · [System monitor tests](https://github.com/JVP11/pulse-system-monitor/actions/runs/47272299327) · [PHP syntax verification](https://github.com/JVP11/foodlink/actions/runs/47272341438).
 
 ## 03 / Technical toolkit
 
