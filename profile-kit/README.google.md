@@ -30,12 +30,12 @@ Interested in algorithms, maintainable software and system design. I explore adv
 
 | Project | Engineering scope | Stack |
 | :--- | :--- | :--- |
-| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Adversarial search engine and recorded benchmark; full UI upload pending. | JavaScript / search |
+| **[Knights vs Dragon](https://github.com/JVP11/knights-vs-dragon)** | Original interactive browser game, Pygame source, notebook and recorded search benchmark. | JavaScript / search |
 | **[VECTOR](https://github.com/JVP11/vector-pathfinding)** | A*, BFS, Dijkstra visualizer and seeded path-cost benchmarks; AI-assisted lab. | Python / JavaScript |
 | **[Smart Energy](https://github.com/JVP11/smart-energy)** | Academic DBMS project with schema, dashboards and deployment documentation. | Flask / PostgreSQL |
 | **[SIGNAL](https://github.com/JVP11/signal-telemetry)** | Synthetic telemetry and live dashboard; AI-assisted lab. | Python / WebSockets |
-| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation and ROS 2 message adapter. | Python / ROS 2 |
-| **[FoodLink](https://github.com/JVP11/foodlink)** | Role-based food redistribution; partial archive recovery, full upload pending. | PHP / MySQL |
+| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation; ROS 2 Jazzy message round-trip verified in CI. | Python / ROS 2 |
+| **[FoodLink](https://github.com/JVP11/foodlink)** | Recovered PHP/MySQL platform; source and preview published, original database-backed app incomplete. | PHP / MySQL |
 
 ## 03 / Technical toolkit
 
