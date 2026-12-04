@@ -70,6 +70,14 @@ Team achievements are credited to their respective teams. AI-assisted learning l
 
 [Native GitHub contributions and achievements](https://github.com/JVP11#js-contribution-activity) · [Recent repositories](https://github.com/JVP11?tab=repositories)
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JVP11/JVP11/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JVP11/JVP11/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/JVP11/JVP11/output/github-snake.svg" alt="Animated visualization of GitHub contribution activity" width="100%"/>
+</picture>
+</div>
+
 <details>
 <summary>Contribution cards and optional animated visuals</summary>
 
@@ -87,6 +95,9 @@ Public third-party cards may be unavailable or rate-limited; language totals do 
 <img src="https://github-profile-trophy.vercel.app/?username=JVP11&theme=gitdimmed&no-frame=true&column=4" alt="GitHub trophies"/>
 -->
 
+<!-- Optional privacy-sensitive view counter; enable only after checking the endpoint and accepting external visitor requests:
+<img src="https://komarev.com/ghpvc/?username=JVP11&color=267d75&style=flat-square&label=Profile+views" alt="Approximate profile page views"/>
+-->
 </details>
 
 ## 07 / Contact
