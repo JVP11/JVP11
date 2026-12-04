@@ -2,16 +2,18 @@
 
 <img src="https://raw.githubusercontent.com/JVP11/JVP11/main/assets/header.svg" alt="Jonathan Varghese Paul | Engineering portfolio" width="100%"/>
 
-<h2>Autonomous systems · Software engineering · Applied AI</h2>
+<h2>Engineering Intelligence. Building Autonomy.</h2>
+
+**Autonomous systems · Robotics · Software engineering · Applied AI**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=79E0CF&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=267D75&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification"/>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=267D75&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification" alt="Autonomous systems · C++ and Python · Robotics and applied AI · Engineering through verification"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=76B900&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=427500&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3300&pause=1000&color=427500&center=true&vCenter=true&width=720&lines=Autonomous%20systems%3BC%2B%2B%20and%20Python%3BRobotics%20and%20applied%20AI%3BEngineering%20through%20verification" alt="Autonomous systems · C++ and Python · Robotics and applied AI · Engineering through verification"/>
 </picture>
 
 <a href="https://in.linkedin.com/in/jonathan-varghese-paul-8a3074330"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/JVP11?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Repositories-267D75?style=flat-square&logo=github&logoColor=white" alt="Repository portfolio"/></a>
+<a href="https://github.com/JVP11?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Repositories-427500?style=flat-square&logo=github&logoColor=white" alt="Repository portfolio"/></a>
 
 Computer Science & Engineering · Mar Athanasius College of Engineering · Kerala, India
 
@@ -19,12 +21,12 @@ Computer Science & Engineering · Mar Athanasius College of Engineering · Keral
 
 ## 01 / About
 
-Building software for intelligent machines and reliable applications. Student engineer with project experience across UAV ground control, perception, simulation and full-stack development.
+Building autonomous systems at the intersection of robotics, AI and software engineering. Computer science student with project experience in UAV ground control, perception, simulation and full-stack development.
 
-- 🎯 Focus: autonomy, algorithms and dependable software.
-- 🔬 Learning: GPU performance, ROS 2 integration and system design.
-- 🛠️ Building: documented prototypes and reproducible engineering experiments.
-- 🤝 Open to: discussing internships, early-career roles and technical collaboration.
+- **Focus:** autonomy, algorithms and dependable software.
+- **Learning:** GPU performance, ROS 2 integration and system design.
+- **Building:** documented prototypes and reproducible engineering experiments.
+- **Open to:** discussing internships, early-career roles and technical collaboration.
 
 ## 02 / Selected work
 
@@ -93,11 +95,11 @@ Team achievements are credited to their respective teams. AI-assisted learning l
 <summary>Contribution cards and optional animated visuals</summary>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C1015,100:267D75&height=190&section=header&text=Jonathan%20Varghese%20Paul&fontSize=38&fontColor=FFFFFF&animation=fadeIn&desc=Autonomous%20systems%20%C2%B7%20Software%20engineering%20%C2%B7%20Applied%20AI&descSize=15&descAlignY=72" alt="Alternative animated profile banner" width="100%"/>
-<img src="https://github-readme-stats.vercel.app/api?username=JVP11&show_icons=true&hide_border=true&bg_color=0C1015&title_color=79E0CF&text_color=DCE6EF&icon_color=79E0CF" alt="GitHub activity statistics" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JVP11&layout=compact&hide_border=true&bg_color=0C1015&title_color=79E0CF&text_color=DCE6EF&exclude_repo=qgroundcontrol,JVP11" alt="Public repository language distribution" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=JVP11&theme=dark&hide_border=true&background=0C1015&ring=79E0CF&fire=79E0CF&currStreakLabel=79E0CF" alt="Contribution streak" width="85%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JVP11&bg_color=0C1015&color=79E0CF&line=79E0CF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:427500&height=190&section=header&text=Jonathan%20Varghese%20Paul&fontSize=38&fontColor=FFFFFF&animation=fadeIn&desc=Autonomous%20systems%20%C2%B7%20Software%20engineering%20%C2%B7%20Applied%20AI&descSize=15&descAlignY=72" alt="Alternative animated profile banner" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=JVP11&show_icons=true&hide_border=true&bg_color=101010&title_color=76B900&text_color=E8E8E8&icon_color=76B900" alt="GitHub activity statistics" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JVP11&layout=compact&hide_border=true&bg_color=101010&title_color=76B900&text_color=E8E8E8&exclude_repo=qgroundcontrol,JVP11" alt="Public repository language distribution" width="48%"/>
+<img src="https://streak-stats.demolab.com/?user=JVP11&theme=dark&hide_border=true&background=101010&ring=76B900&fire=76B900&currStreakLabel=76B900" alt="Contribution streak" width="85%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JVP11&bg_color=101010&color=76B900&line=76B900&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
 </div>
 
 Public third-party cards may be unavailable or rate-limited; language totals do not measure proficiency. Trophy service is disabled by default because its public endpoint has reported outages. Optional documented endpoint: [GitHub Profile Trophy](https://github-profile-trophy.vercel.app/?username=JVP11&theme=gitdimmed).
@@ -107,7 +109,7 @@ Public third-party cards may be unavailable or rate-limited; language totals do 
 -->
 
 <!-- Optional privacy-sensitive view counter; enable only after checking the endpoint and accepting external visitor requests:
-<img src="https://komarev.com/ghpvc/?username=JVP11&color=267d75&style=flat-square&label=Profile+views" alt="Approximate profile page views"/>
+<img src="https://komarev.com/ghpvc/?username=JVP11&color=427500&style=flat-square&label=Profile+views" alt="Approximate profile page views"/>
 -->
 </details>
 
@@ -118,5 +120,5 @@ Public third-party cards may be unavailable or rate-limited; language totals do 
 Public contact email, personal website and X account are not listed until confirmed.
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C1015,100:267D75&height=85&section=footer&animation=fadeIn" alt="Footer wave" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:427500&height=85&section=footer&animation=fadeIn" alt="Footer wave" width="100%"/>
 </div>
