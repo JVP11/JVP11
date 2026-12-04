@@ -1,39 +1,55 @@
-<h1 align="center">Jonathan Varghese Paul</h1>
 <p align="center">
-  Autonomy · Ground control · Multi-agent robotics
+  <img src="./assets/header.svg" width="100%" alt="Jonathan Varghese Paul — Autonomy, Robotics and Intelligent Systems"/>
 </p>
 
-<p align="center">
-  Building flight software and operator tools that stay safe under real hardware constraints.
-</p>
+<h3 align="center">Building software for machines that operate in the real world.</h3>
+<p align="center">Computer Science & Engineering · India</p>
 
 ---
 
-### Focus
+## 01 / Engineering focus
 
-- **Unmanned systems** — MAVLink ground stations, PX4 / ArduPilot fleets, USB and radio identity
-- **Swarm operations** — coverage split from survey geometry, per-vehicle mission upload
-- **Simulation-first robotics** — ROS 2, Gazebo, and agent pipelines that do not skip safety gates
+I am a computer science engineering student working at the intersection of autonomous systems, robotics and applied AI. My interests span flight software, multi-agent coordination, operator interfaces and edge perception — with an emphasis on simulation, hardware integration and operational safety.
+
+| Domain | Focus |
+| :--- | :--- |
+| **Autonomous aerial systems** | MAVLink, ground control, mission planning and fleet coordination |
+| **Robotics & autonomy** | Multi-agent planning, ROS 2, Gazebo and simulation-first development |
+| **Computer vision** | Visual perception, lane detection and edge inference |
+| **Systems engineering** | Hardware–software integration, telemetry and safety-aware control |
+
+## 02 / Selected engineering work
+
+| Project | Engineering scope |
+| :--- | :--- |
+| **ASTHRA** | Multi-UAV ground control development: KML survey geometry, percentage-based area allocation and per-vehicle mission upload. Qt 6 / MAVLink. In development. |
+| **[RIA](https://github.com/JVP11/RIA)** | Cognitive robotics exploration with multi-agent planning, ROS 2 and Gazebo. |
+| **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Camera-based autonomous vehicle development, perception and control. |
+| **[NOVAGEN](https://github.com/JVP11/NOVAGEN)** | SafeInk: interdisciplinary food-freshness innovation exploring smartphone image processing and on-device analysis. |
+| **[Smart Energy](https://github.com/JVP11/smart-energy)** | Energy systems software exploration. |
+
+## 03 / Technical toolkit
+
+| Layer | Technologies |
+| :--- | :--- |
+| Languages | `Python` · `C++` · `C` |
+| Autonomy | `PX4` · `MAVLink` · `MAVSDK` · `ROS 2` |
+| Simulation | `Gazebo` · `SITL` |
+| Perception | `OpenCV` · `TensorFlow Lite` |
+| Interfaces & platforms | `Qt / QML` · `Linux` · `NVIDIA Jetson` · `Arduino` |
+
+## 04 / Recognition & team milestones
+
+- **NIDAR 2026** — AIR 1, Outstanding Design Presentation, Team Latency Zero.
+- **aBAJA SAEINDIA 2026** — 7th in object detection and 14th overall, team results.
+- **FAO Youth Agrifood Innovation Challenge** — National finalist, Better Production category, Team NOVAGEN.
+
+## 05 / Engineering philosophy
+
+**Simulate before deployment. Validate before actuation. Design for failure, not just success.**
+
+Interested in collaboration across autonomous systems, robotics and applied AI.
 
 ---
 
-### Featured work
-
-| Project | Description |
-|---------|-------------|
-| **[ASTHRA](https://github.com/JVP11/asthra)** | Industrial N-drone GCS. Load KML land, allocate area by percent, split and upload. Never auto-arms. Qt 6 / MAVLink. |
-| **[RIA](https://github.com/JVP11/RIA)** | Cognitive robotics stack: multi-agent planning, ROS 2, and Gazebo for simulation-first automation. |
-| **[NOVAGEN](https://github.com/JVP11/NOVAGEN)** | Applied research codebase. |
-| **[smart-energy](https://github.com/JVP11/smart-energy)** | Energy systems work. |
-
----
-
-### Stack
-
-`C++` `Qt / QML` `MAVLink` `Python` `ROS 2` `Gazebo` `Linux`
-
----
-
-### Contact
-
-GitHub: [JVP11](https://github.com/JVP11)
+<p align="center"><a href="https://github.com/JVP11">GITHUB / JVP11</a> &nbsp; · &nbsp; ENGINEERING THROUGH EXPERIMENTATION</p>
