@@ -50,6 +50,18 @@ I am a computer science engineering student working at the intersection of auton
 
 Interested in collaboration across autonomous systems, robotics and applied AI.
 
+## 06 / Engineering labs
+
+Small AI-assisted learning prototypes, separate from competition and team projects.
+
+| Lab | Scope |
+| :--- | :--- |
+| [PULSE](https://github.com/JVP11/pulse-system-monitor) | System resource monitoring |
+| [VECTOR](https://github.com/JVP11/vector-pathfinding) | A* grid path planning |
+| [SENTINEL](https://github.com/JVP11/sentinel-vision) | Local camera motion detection |
+| [ORBIT](https://github.com/JVP11/orbit-simulator) | Interactive two-body simulation |
+| [SIGNAL](https://github.com/JVP11/signal-telemetry) | Synthetic WebSocket telemetry |
+
 ---
 
 <p align="center"><a href="https://github.com/JVP11">GITHUB / JVP11</a> &nbsp; · &nbsp; ENGINEERING THROUGH EXPERIMENTATION</p>
