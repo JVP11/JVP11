@@ -32,7 +32,7 @@ Interested in reliable autonomous systems, operator tooling and safety-aware rob
 | :--- | :--- | :--- |
 | **[ASTHRA](https://github.com/JVP11/qgroundcontrol)** | QGroundControl-derived fleet mission planning; upstream attribution retained. | C++ / Qt / MAVLink |
 | **[Autonomous BAJA](https://github.com/JVP11/ABAJA_submission)** | Team competition reports and recorded results; complete source not public. | Computer vision / controls |
-| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation and ROS 2 message adapter. | Python / ROS 2 |
+| **[RIA](https://github.com/JVP11/RIA)** | Simulation-only task allocation; ROS 2 Jazzy message round-trip verified in CI. | Python / ROS 2 |
 | **[SIGNAL](https://github.com/JVP11/signal-telemetry)** | Synthetic telemetry and live dashboard; AI-assisted lab. | Python / WebSockets |
 | **[VECTOR](https://github.com/JVP11/vector-pathfinding)** | A*, BFS, Dijkstra visualizer and seeded path-cost benchmarks; AI-assisted lab. | Python / JavaScript |
 | **[SENTINEL](https://github.com/JVP11/sentinel-vision)** | Motion analysis and CPU/CUDA/TensorRT benchmark tooling; GPU results pending. | Python / OpenCV / ONNX |
